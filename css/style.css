@@ -1,0 +1,97 @@
+.logo {
+  width: 50px;
+  height: 50px;
+}
+.mini-sidebar {
+  width: 75px;
+  background-color: white;
+  height: 100vh;
+  position: fixed;
+  top: 0%;
+  left: 0%;
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1050;
+}
+li {
+  list-style: none;
+  padding: 0;
+}
+.toggle button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.full-sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100vh;
+  transition: left 700ms ease;
+  z-index: 1050;
+  padding: 1rem;
+}
+.full-sidebar.active {
+  left: 70px;
+}
+.full-sidebar li {
+  margin-bottom: 16px;
+}
+.full-sidebar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+.card-meals{
+    position: relative;
+    width: 100%;
+    
+}
+.title{
+     background-color:rgb(255, 255, 255,0.8);
+     height: 0;
+    position: absolute;
+    bottom:  0;
+    top: 0;
+    right: 0;
+    left: 0;
+    color: #fff;
+    opacity: 0;
+    transition:opacity 800ms , height 500ms ;  
+    display: flex;
+    align-items: center;
+
+    color: black;
+}
+ .card-meals:hover .title{
+   opacity: 1;
+   height: 100%;
+}
+.h2-cat{
+text-align: center;
+}
+.title-h2{
+     background-color:rgb(255, 255, 255,0.8);
+     height: 0;
+    position: absolute;
+    bottom:  0;
+    top: 0;
+    right: 0;
+    left: 0;
+    color: #fff;
+    opacity: 0;
+    transition:opacity 800ms , height 500ms ;  
+    color: black;
+    text-align: center;
+    border-radius: 10px;
+
+}
+ .card-meals:hover .title-h2{
+   opacity: 1;
+   height: 100%;
+}

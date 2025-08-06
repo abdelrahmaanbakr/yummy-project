@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"  data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy</title>
+     <link rel="icon" href="/images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+     <div class="mini-sidebar">
+        <img src="./images/logo.png" alt="" class="logo">
+        <div class="toggle">
+            <button id="toggle-button" >
+                <li><i id="toggle-btn" class="fa-solid fa-bars fs-2 p-2 text-dark "></i></li>
+                <li ><i id="x"  class="fa-solid fa-x fs-2 p-2 text-dark d-none "></i></li>
+            </button>
+        </div>
+        <div class="icon">
+            <li><i class="fa-solid fa-globe text-dark"></i></li>
+            <li><i class="fa-solid fa-share-nodes text-dark"></i></li>
+        </div>
+    </div>
+    <div   class="full-sidebar bg-black" id="full-nav">
+        <ul >
+            <li><a  href="./search.html">Search</a></li>
+            <li><a href="./category.html">Categories</a> </li>
+            <li><a href="./Area.html">Areas</a> </li>
+            <li><a href="./ingredient.html">Ingrdients</a> </li>
+            <li><a href="./contact.html">Contact</a> </li>
+        </ul>
+    </div>
+
+    <div class="container py-5">
+        <div class="row g-4" id="ingrdientsData">
+          
+        </div>
+    </div>
+
+
+
+    <script src="./js/index.js"></script>
+    <script src="./js/ingredient.js"></script>
+    
+</body>
+</html>

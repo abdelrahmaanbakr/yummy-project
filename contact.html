@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy</title>
+    <link rel="icon" href="/images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+        ::placeholder {
+            color: #6c757d;
+            /* مثلاً رمادي غامق */
+            opacity: 1;
+            /* تأكد إنه واضح */
+        }
+
+
+        input[type="text"]::placeholder {
+            color: #6c757d;
+        }
+
+        input[type="tel"]::placeholder {
+            color: #6c757d;
+        }
+
+        input[type="password"]::placeholder {
+            color: #6c757d;
+        }
+
+        input[type="number"]::placeholder {
+            color: #6c757d;
+        }
+
+        input[type="email"]::placeholder {
+            color: #6c757d;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="mini-sidebar">
+        <img src="./images/logo.png" alt="" class="logo">
+        <div class="toggle">
+            <button id="toggle-button">
+                <li><i id="toggle-btn" class="fa-solid fa-bars fs-2 p-2 text-dark "></i></li>
+                <li><i id="x" class="fa-solid fa-x fs-2 p-2 text-dark d-none "></i></li>
+            </button>
+        </div>
+        <div class="icon">
+            <li><i class="fa-solid fa-globe text-dark"></i></li>
+            <li><i class="fa-solid fa-share-nodes text-dark"></i></li>
+        </div>
+    </div>
+    <div class="full-sidebar bg-black" id="full-nav">
+        <ul>
+            <li><a href="./search.html">Search</a></li>
+            <li><a href="./category.html">Categories</a> </li>
+            <li><a href="./Area.html">Areas</a> </li>
+            <li><a href="./ingredient.html">Ingrdients</a> </li>
+            <li><a href="./contact.html">Contact</a> </li>
+        </ul>
+    </div>
+    <div class="container py-5 d-flex flex-column justify-content-center min-vh-100 align-items-center  gap-5">
+        <div class="row">
+            <div class="w-50">
+
+                <input class="form-control mb-3 bg-light     " type="text" placeholder="Enter Your Name">
+                <input class="form-control mb-3 bg-light " type="tel" placeholder="Enter Your phone">
+                <input class="form-control mb-3 bg-light " type="password" placeholder="Enter Your password">
+            </div>
+            <div class="w-50">
+                <input class="form-control mb-3 bg-light " type="email" placeholder="Enter Your Email">
+                <input class="form-control mb-3 bg-light " type="number" placeholder="Enter Your Age">
+                <input class="form-control mb-3 bg-light " type="password" placeholder="Repassword">
+            </div>
+            <div class="d-flex justify-content-center">
+                <button class="btn btn-outline-danger px-5 ">Submit</button>
+            </div>
+
+            
+        </div>
+
+
+
+    </div>
+
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
